@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+kaggle.json
+.ipynb_checkpoints/
