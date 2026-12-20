@@ -70,9 +70,8 @@ scrolltrap/
 │   ├── figures/              all charts (PNG)
 │   ├── metrics.json          all results (read by the dashboard)
 │   └── cleaning_log.txt      every cleaning step and what it changed
-├── REPORT.md / REPORT.pdf    project report
-├── AI_LOG.md                 AI usage log
-└── docs/DEFENCE_GUIDE_RU.md  defence preparation (in Russian)
+├── REPORT.md                 project report
+└── AI_LOG.md                 AI usage log
 ```
 
 ## Notebook sections
