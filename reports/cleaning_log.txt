@@ -1,0 +1,21 @@
+missing values: 0
+duplicate students (same answers, other ID): 1 -> removed
+values outside 10-40 in age: 0
+values outside 0-24 in avg_daily_usage_hours: 0
+values outside 0-24 in sleep_hours_per_night: 0
+values outside 1-10 in mental_health_score: 0
+values outside 0-10 in conflicts_over_social_media: 0
+values outside 1-10 in addicted_score: 0
+usage + sleep more than 24 hours: 0
+students after cleaning: 704; share with high risk: 0.578
+World Bank list: 296 rows, 79 aggregates removed
+real countries: 217
+share of missing values: {'IT.CEL.SETS.P2': 0.093, 'IT.NET.USER.ZS': 0.134, 'NY.GDP.PCAP.CD': 0.037, 'SP.URB.TOTL.IN.ZS': 0.0}
+World Bank values kept: 8107
+internet % outside 0-100: 0
+urban % outside 0-100: 0
+GDP per person 0 or less: 0
+mobile subscriptions above 100 per 100 people: 64% of rows (normal: 2+ SIM cards)
+mobile subscriptions above 450 per 100 people (impossible jump) removed: 1 [['FJI', 2024, 574.152332512188]]
+student countries: 110; names fixed for 143 students
+not in the World Bank list: ['Taiwan', 'Vatican City'] (2 students) -> kept, but without World Bank data

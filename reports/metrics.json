@@ -1,0 +1,278 @@
+{
+  "task1": {
+    "n_train": 563,
+    "n_test": 141,
+    "final_model": "Logistic Regression",
+    "rule_baseline": {
+      "name": "Baseline (rule: hours >= 4.5)",
+      "threshold": 4.5
+    },
+    "table": [
+      {
+        "features": "honest",
+        "model": "Baseline (most frequent)",
+        "cv_f1": 0.732,
+        "cv_auc": 0.5,
+        "test_accuracy": 0.582,
+        "test_precision": 0.582,
+        "test_recall": 1.0,
+        "test_f1": 0.735,
+        "test_auc": 0.5
+      },
+      {
+        "features": "honest",
+        "model": "Logistic Regression",
+        "cv_f1": 0.905,
+        "cv_auc": 0.965,
+        "test_accuracy": 0.879,
+        "test_precision": 0.882,
+        "test_recall": 0.915,
+        "test_f1": 0.898,
+        "test_auc": 0.956
+      },
+      {
+        "features": "honest",
+        "model": "Random Forest",
+        "cv_f1": 0.887,
+        "cv_auc": 0.957,
+        "test_accuracy": 0.872,
+        "test_precision": 0.872,
+        "test_recall": 0.915,
+        "test_f1": 0.893,
+        "test_auc": 0.955
+      },
+      {
+        "features": "honest + sleep",
+        "model": "Baseline (most frequent)",
+        "cv_f1": 0.732,
+        "cv_auc": 0.5,
+        "test_accuracy": 0.582,
+        "test_precision": 0.582,
+        "test_recall": 1.0,
+        "test_f1": 0.735,
+        "test_auc": 0.5
+      },
+      {
+        "features": "honest + sleep",
+        "model": "Logistic Regression",
+        "cv_f1": 0.923,
+        "cv_auc": 0.974,
+        "test_accuracy": 0.887,
+        "test_precision": 0.912,
+        "test_recall": 0.89,
+        "test_f1": 0.901,
+        "test_auc": 0.959
+      },
+      {
+        "features": "honest + sleep",
+        "model": "Random Forest",
+        "cv_f1": 0.934,
+        "cv_auc": 0.977,
+        "test_accuracy": 0.894,
+        "test_precision": 0.914,
+        "test_recall": 0.902,
+        "test_f1": 0.908,
+        "test_auc": 0.967
+      },
+      {
+        "features": "leaky (all columns)",
+        "model": "Baseline (most frequent)",
+        "cv_f1": 0.732,
+        "cv_auc": 0.5,
+        "test_accuracy": 0.582,
+        "test_precision": 0.582,
+        "test_recall": 1.0,
+        "test_f1": 0.735,
+        "test_auc": 0.5
+      },
+      {
+        "features": "leaky (all columns)",
+        "model": "Logistic Regression",
+        "cv_f1": 1.0,
+        "cv_auc": 1.0,
+        "test_accuracy": 0.993,
+        "test_precision": 0.988,
+        "test_recall": 1.0,
+        "test_f1": 0.994,
+        "test_auc": 0.998
+      },
+      {
+        "features": "leaky (all columns)",
+        "model": "Random Forest",
+        "cv_f1": 0.992,
+        "cv_auc": 1.0,
+        "test_accuracy": 0.993,
+        "test_precision": 0.988,
+        "test_recall": 1.0,
+        "test_f1": 0.994,
+        "test_auc": 0.997
+      },
+      {
+        "features": "honest",
+        "model": "Baseline (rule: hours >= 4.5)",
+        "cv_f1": 0.845,
+        "cv_auc": 0.925,
+        "test_accuracy": 0.837,
+        "test_precision": 0.883,
+        "test_recall": 0.829,
+        "test_f1": 0.855,
+        "test_auc": 0.92
+      }
+    ],
+    "confusion_matrix": [
+      [
+        49,
+        10
+      ],
+      [
+        7,
+        75
+      ]
+    ],
+    "permutation_importance": {
+      "gender": 0.0023,
+      "age": 0.0126,
+      "relationship_status": 0.0129,
+      "academic_level": 0.0213,
+      "platform_name": 0.0519,
+      "avg_daily_usage_hours": 0.2579
+    },
+    "test_rows_with_twin": 6,
+    "test_f1_without_twins": 0.906,
+    "country_experiment": [
+      {
+        "features": "honest",
+        "model": "Logistic Regression",
+        "cv_f1_random_split": 0.905,
+        "cv_f1_split_by_country": 0.878
+      },
+      {
+        "features": "honest",
+        "model": "Random Forest",
+        "cv_f1_random_split": 0.887,
+        "cv_f1_split_by_country": 0.859
+      },
+      {
+        "features": "honest + World Bank",
+        "model": "Logistic Regression",
+        "cv_f1_random_split": 0.917,
+        "cv_f1_split_by_country": 0.888
+      },
+      {
+        "features": "honest + World Bank",
+        "model": "Random Forest",
+        "cv_f1_random_split": 0.955,
+        "cv_f1_split_by_country": 0.857
+      }
+    ]
+  },
+  "task2": {
+    "k_table": [
+      {
+        "k": 2,
+        "inertia": 510.953,
+        "silhouette": 0.537,
+        "baseline_random_labels": 0.001,
+        "baseline_shuffled_data": 0.327
+      },
+      {
+        "k": 3,
+        "inertia": 353.543,
+        "silhouette": 0.413,
+        "baseline_random_labels": -0.021,
+        "baseline_shuffled_data": 0.364
+      },
+      {
+        "k": 4,
+        "inertia": 265.739,
+        "silhouette": 0.392,
+        "baseline_random_labels": -0.034,
+        "baseline_shuffled_data": 0.354
+      },
+      {
+        "k": 5,
+        "inertia": 212.42,
+        "silhouette": 0.423,
+        "baseline_random_labels": -0.049,
+        "baseline_shuffled_data": 0.328
+      },
+      {
+        "k": 6,
+        "inertia": 170.108,
+        "silhouette": 0.461,
+        "baseline_random_labels": -0.062,
+        "baseline_shuffled_data": 0.341
+      },
+      {
+        "k": 7,
+        "inertia": 137.27,
+        "silhouette": 0.455,
+        "baseline_random_labels": -0.071,
+        "baseline_shuffled_data": 0.344
+      },
+      {
+        "k": 8,
+        "inertia": 111.444,
+        "silhouette": 0.452,
+        "baseline_random_labels": -0.072,
+        "baseline_shuffled_data": 0.342
+      }
+    ],
+    "chosen_k": 3,
+    "silhouette": 0.413,
+    "stability_ari": 1.0,
+    "profiles": [
+      {
+        "segment_name": "Balanced users",
+        "students": 236,
+        "avg_daily_usage_hours": 3.64,
+        "sleep_hours_per_night": 8.06,
+        "mental_health_score": 7.23,
+        "conflicts_over_social_media": 2.04,
+        "addicted_score": 4.94,
+        "pct_high_risk": 0.15
+      },
+      {
+        "segment_name": "Warning zone",
+        "students": 257,
+        "avg_daily_usage_hours": 4.92,
+        "sleep_hours_per_night": 6.83,
+        "mental_health_score": 6.21,
+        "conflicts_over_social_media": 2.75,
+        "addicted_score": 6.45,
+        "pct_high_risk": 0.62
+      },
+      {
+        "segment_name": "Heavy scrollers",
+        "students": 211,
+        "avg_daily_usage_hours": 6.35,
+        "sleep_hours_per_night": 5.59,
+        "mental_health_score": 5.14,
+        "conflicts_over_social_media": 3.87,
+        "addicted_score": 8.09,
+        "pct_high_risk": 1.0
+      }
+    ]
+  },
+  "countries": {
+    "n_countries_10plus": 24,
+    "spearman": {
+      "internet_users_pct": {
+        "rho": -0.36,
+        "p": 0.084
+      },
+      "mobile_subs_per100": {
+        "rho": -0.571,
+        "p": 0.004
+      },
+      "gdp_per_capita_usd": {
+        "rho": -0.398,
+        "p": 0.054
+      },
+      "urban_pop_pct": {
+        "rho": -0.397,
+        "p": 0.054
+      }
+    }
+  }
+}
